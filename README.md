@@ -1,10 +1,10 @@
 #  Land Classification Using Deep Learning (CNN & Vision Transformers)
 
-This project is an AI capstone focused on **binary image classification of satellite imagery**, distinguishing **agricultural** from **non-agricultural land**. It demonstrates the full deep-learning pipeline — from data preparation to model comparison — using **Keras (TensorFlow)** and **PyTorch**, including **CNNs** and **CNN–Vision Transformer (ViT) hybrids**.
+This project is an AI capstone focused on binary image classification of satellite imagery, distinguishing agricultural from non-agricultural land. It demonstrates the full deep-learning pipeline  from data preparation to model comparison using Keras (TensorFlow) and PyTorch, including CNNs and CNN–Vision Transformer (ViT) hybrids.
 
 
  Project Motivation
-Manual land classification from satellite images is time-consuming and error-prone. This project simulates a real-world use case for a **fertilizer or agritech company**, using AI to:
+Manual land classification from satellite images is time-consuming and error-prone. This project simulates a real-world use case for a fertilizer or agritech company, using AI to:
 - Automate land classification
 - Improve scalability and consistency
 - Support data-driven strategic decisions
@@ -18,8 +18,6 @@ Models & Techniques Used
   Data Augmentation
 - Transfer Learning
 - Model Evaluation & Comparison
-
----
 
 Dataset Structure
 
